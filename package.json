@@ -20,6 +20,7 @@
     "e2e:chrome": "cypress run --browser chrome",
     "e2e:edge": "cypress run --browser edge",
     "e2e:firefox": "cypress run --browser firefox",
+    "e2e:webkit": "cypress run --browser webkit",
     "e2e:record": "cypress run --record",
     "e2e:record:chrome": "cypress run --record --browser chrome",
     "e2e:record:edge": "cypress run --record --browser edge",
@@ -29,6 +30,7 @@
     "test:ci:chrome": "run-p --race start e2e:chrome",
     "test:ci:edge": "run-p --race start e2e:edge",
     "test:ci:firefox": "run-p --race start e2e:firefox",
+    "test:ci:webkit": "run-p --race start e2e:webkit",
     "test:ci:record": "run-p --race start e2e:record",
     "test:ci:record:chrome": "run-p --race start e2e:record:chrome",
     "test:ci:record:edge": "run-p --race start e2e:record:edge",
@@ -76,12 +78,14 @@
     "eslint-plugin-yml": "3.10.1",
     "globals": "17.14.0",
     "husky": "9.1.7",
+    "playwright-webkit": "1.65.1",
     "start-server-and-test": "3.0.13"
   },
   "engines": {
     "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
   },
   "allowScripts": {
-    "cypress": true
+    "cypress": true,
+    "playwright-webkit": true
   }
 }
