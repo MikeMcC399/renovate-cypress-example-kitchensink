@@ -17,14 +17,14 @@ jobs:
           node-version-file: .node-version
           cache: npm
       - name: Install npm dependencies
-        uses: cypress-io/github-action@0ed14f5d30c4ad6e5e8ffb6f57dbb69150137a3f # v7.4.10
+        uses: cypress-io/github-action@0e7f4b3b230a150d0d6fc4ab044a593e2c497601 # v7.4.11
         with:
           runTests: false
           build: npm run build # runs linting
       - name: Install playwright dependencies
         run: npx playwright install-deps webkit
       - name: Run Cypress tests
-        uses: cypress-io/github-action@0ed14f5d30c4ad6e5e8ffb6f57dbb69150137a3f # v7.4.10
+        uses: cypress-io/github-action@0e7f4b3b230a150d0d6fc4ab044a593e2c497601 # v7.4.11
         with:
           install: false
           start: npm start
